@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-multipart
+numpy
+opencv-python
+python-dotenv
+psutil
+pillow
+pyngrok
+sgfmill

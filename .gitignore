@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+
+# Environment Variables
+.env
+
+# Logs
+*.log
+gtp_logs/
+
+# External Libraries & Large Models
+# User requested to exclude image2sgf as it is an external open source project
+image2sgf_lib/
+
+# Temporary files
+.pytest_cache/
+*.tmp
+*.bak

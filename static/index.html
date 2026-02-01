@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KataGo Go Analysis</title>
+    <link rel="stylesheet" href="styles.css?v=10">
+</head>
+<body>
+    <div class="container">
+        
+        <div class="main-layout">
+            <!-- Left Panel: Controls -->
+            <div class="left-panel">
+                <div class="box upload-box">
+                    <h3>1. Select Image</h3>
+                    <label for="imageFile" class="custom-file-upload">
+                        Browse...
+                    </label>
+                    <input type="file" id="imageFile" accept=".jpg, .jpeg, .png" style="display: none;">
+                    <div id="fileName" style="text-align: center; color: #555; margin-top: 5px; min-height: 20px; font-size: 0.9em;"></div>
+                    
+                    <div class="options-row" style="margin-top: 15px; margin-bottom: 15px;">
+                        <label><strong>Next to Move:</strong></label>
+                        <div style="display: flex; gap: 10px; margin-top: 5px;">
+                            <label><input type="radio" name="nextMove" value="B" checked> Black</label>
+                            <label><input type="radio" name="nextMove" value="W"> White</label>
+                        </div>
+                    </div>
+
+                    <button id="analyzeBtn">Analyze</button>
+                </div>
+                
+                <div class="box preview-box hidden" id="previewContainer">
+                    <h3>Image Preview</h3>
+                    <img id="imagePreview" src="" alt="Image Preview">
+                </div>
+            </div>
+
+            <!-- Right Panel: Results -->
+            <div class="right-panel">
+                 <div id="loading" class="hidden">Analyzing... Please wait.</div>
+                 <div id="error" class="error-container hidden"></div>
+
+                 <div id="boardContainer" class="box board-box hidden" style="text-align: center;">
+                    <h3>Resulting Board</h3>
+                    <canvas id="goBoard" width="380" height="380" style="border: 1px solid #333; background: #DEB887; max-width: 100%;"></canvas>
+                </div>
+
+                <div id="results" class="box results-box hidden">
+                    <h3>Analysis Results</h3>
+                    <div id="resultsList"></div>
+                </div>
+
+                <div id="performance" class="box performance-box hidden">
+                    <h3>Performance</h3>
+                    <div id="performanceList"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js?v=9"></script>
+</body>
+</html>
